@@ -1,0 +1,12 @@
+# Core dependencies
+tqdm>=4.65.0
+
+# LLM Providers (install one or both)
+openai>=1.0.0
+anthropic>=0.40.0
+
+# Replay Buffer (HuggingFace datasets)
+datasets>=2.14.0
+
+# MinHash Deduplication
+datasketch>=1.6.0
